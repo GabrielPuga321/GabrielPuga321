@@ -1,9 +1,9 @@
-<h1 align="center">Hi, I'm Gabriel Puga 👋</h1>
+<h1 align="center">Hi, I'm Gabriel Puga 🧑🏻‍💻</h1>
 <h3 align="center">Backend Developer · Computer Engineering Student</h3>
 
 <p align="center">
 I'm a Computer Engineering student (<i>Licenciatura em Engenharia Informática</i>) at <b>Instituto Politécnico de Tomar</b>, Portugal.<br/>
-I build backend systems with <b>Java and Spring Boot</b>, and I've also shipped work in mobile, game development and IoT.
+I build backend systems with <b>Java and Spring Boot</b>, and I've also shipped work in mobile,.
 </p>
 
 ---
@@ -12,7 +12,6 @@ I build backend systems with <b>Java and Spring Boot</b>, and I've also shipped 
 
 - **Thoth** — a gamified learning app for university students (quizzes, levelled challenges, achievements, rankings and spaced repetition), built as a team at [DreamTeamThoth](https://github.com/DreamTeamThoth).
   I work mainly on the **backend**: a modular monolith in Spring Boot with JWT authentication, Flyway database migrations, rate limiting and security hardening, delivered through pull requests and code review.
-- Studying for the **Oracle Certified Professional: Java SE 25 Developer** certification.
 - Growing my skills in **QA and automated testing**.
 
 ### 🛠️ What I can do
@@ -20,11 +19,7 @@ I build backend systems with <b>Java and Spring Boot</b>, and I've also shipped 
 - **Backend** — REST APIs with Java & Spring Boot and C# & ASP.NET Core, authentication/authorization (JWT), layered and modular architecture, database migrations
 - **Databases** — relational modelling and MySQL: stored procedures, triggers, events, indexes and replication
 - **Mobile** — React Native with TypeScript; native Android with Kotlin
-- **Game development** — 2D pixel-art games in Unity (C#), integrated into a React Native app
-- **Distributed systems** — blockchain, cryptography, Merkle trees and parallel programming in Java
-- **Networks & security** — Linux, network configuration and security auditing (Nmap, Netcat, Wireshark on Kali Linux)
-- **IoT** — Raspberry Pi and Arduino projects
-
+- **Distributed systems** — , cryptography, Merkle trees and parallel programming in Java
 ### 💻 Tech stack
 
 **Languages**
@@ -51,4 +46,4 @@ I build backend systems with <b>Java and Spring Boot</b>, and I've also shipped 
 
 ---
 
-<p align="center"><i>Open to internships and junior opportunities in backend development and software QA.</i></p>
+<p align="center"><i>Open to opportunities in backend development.</i></p>
